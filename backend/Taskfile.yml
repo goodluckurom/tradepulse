@@ -1,0 +1,33 @@
+version: "3"
+
+tasks:
+  run:
+    desc: Run the app directly from source
+    cmds:
+      - go run cmd/api/main.go
+
+  build:
+    desc: Build the app
+    cmds:
+      - go build -o bin/app cmd/api/main.go
+
+  start:
+    desc: Run the built executable
+    cmds:
+      - ./bin/app
+
+  tidy:
+    desc: Clean up modules
+    cmds:
+      - go mod tidy
+
+  dev:
+    desc: Run with live reload using air (custom config)
+    cmds:
+      - air -c .air.toml
+
+  # Additional task to generate default air config
+  air-init:
+    desc: Generate default air configuration
+    cmds:
+      - air init

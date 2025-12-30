@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to Chestiny!</title>
+    <style>
+      /* Base styles */
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f5f5f5;
+      }
+      .container {
+        max-width: 500px;
+        margin: 20px auto;
+        background-color: #ffffff;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+      .header {
+        background-color: #008753; /* Nigerian green */
+        padding: 30px 0;
+        text-align: center;
+      }
+      .header h1 {
+        color: #fff;
+        margin: 0;
+        font-size: 28px;
+        font-weight: 700;
+      }
+      .content {
+        padding: 30px;
+      }
+      .greeting {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 20px;
+        color: #008753;
+      }
+      .button {
+        display: inline-block;
+        padding: 12px 30px;
+        background-color: #008753;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: 600;
+        margin: 20px 0;
+        text-align: center;
+        transition: background-color 0.2s ease;
+      }
+      .button:hover {
+        background-color: #006b43;
+      }
+      .chess-icon {
+        text-align: center;
+        margin: 20px 0;
+      }
+      .chess-icon svg {
+        width: 60px;
+        height: 60px;
+        fill: #008753;
+      }
+      .footer {
+        background-color: #111;
+        padding: 15px;
+        text-align: center;
+        font-size: 12px;
+        color: #fff;
+      }
+      .features {
+        margin: 20px 0;
+        padding-left: 20px;
+      }
+      .features li {
+        margin-bottom: 10px;
+        color: #555;
+      }
+      @media only screen and (max-width: 600px) {
+        .container {
+          margin: 0;
+          border-radius: 0;
+        }
+        .content {
+          padding: 20px;
+        }
+        .header h1 {
+          font-size: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Welcome to Chestiny</h1>
+      </div>
+
+      <div class="content">
+        <p class="greeting">Hello {{.Name}},</p>
+
+        <p>
+          We're excited to welcome you to Chestiny! Your account is now ready
+          for action.
+        </p>
+
+        <div class="chess-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path
+              d="M19 22H5v-2h14v2m-2-12c-1.42 0-2.74.77-3.45 2H13V7h3V5h-3V2h-2v3H8v2h3v5h-.55C9.35 10.26 7.39 10 5.5 10c-1.95 0-3.6.68-4.96 2.04C.68 13.4 0 15.05 0 17s.68 3.6 2.04 4.96C3.4 23.32 5.05 24 7 24c1.95 0 3.6-.68 4.96-2.04C13.32 20.6 14 18.95 14 17v-1.3c.91.54 1.96.8 3 .8 2.76 0 5-2.24 5-5s-2.24-5-5-5z"
+            />
+          </svg>
+        </div>
+
+        <p>You now have access to:</p>
+
+        <ul class="features">
+          <li>Play against players worldwide</li>
+          <li>Exclusive chess tutorials</li>
+          <li>Community tournaments</li>
+          <li>Money rewards for winners</li>
+        </ul>
+
+        <div style="text-align: center">
+          <a href="https://chestiny.com/login" class="button">Start Playing</a>
+        </div>
+
+        <p>If you have any questions, our support team is ready to help.</p>
+      </div>
+
+      <div class="footer">
+        <p>© 2025 Chestiny. All rights reserved.</p>
+      </div>
+    </div>
+  </body>
+</html>
